@@ -1,0 +1,4 @@
+arduino -> 文件 -> 首选项 -> 附件开发板管理器网址 将下方网址粘贴进去即可
+http://arduino.esp8266.com/stable/package_esp8266com_index.json
+
+

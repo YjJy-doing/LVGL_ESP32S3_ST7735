@@ -1,0 +1,6 @@
+esp     电源      舵机
+3v3     3v3       
+en      3v3
+IO                IO
+        5V        5V
+GND     GND       GND
